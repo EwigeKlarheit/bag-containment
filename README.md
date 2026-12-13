@@ -1,6 +1,6 @@
 # Pure CQ containment: Lean proof and replay
 
-Private review draft. The proof covers the conclusions and restrictions in Theorems 23–25 of the supplied notes via a partly different construction. This does not claim a publication date, a priority result, or a formalization of every intervening lemma in those notes.
+Public review draft. The proof covers the conclusions and restrictions in Theorems 23–25 of the supplied notes via a partly different construction.
 
 **Read first:** [short paper](PAPER.md) and [claim-by-claim map](FORMALIZATION.md). The combined entry is [EffectiveSharpFinal.lean](Bag/EffectiveSharpFinal.lean); the quantifiers live in [EffectiveSharpGoal.lean](Bag/EffectiveSharpGoal.lean). [Statements.lean](Statements.lean) prints their types, several bridges, two concrete sanity tests and their transitive logical dependencies.
 
@@ -22,4 +22,3 @@ The only argument is a clean, Git-backed Mathlib checkout with its own dependenc
 * Expected normalized proof-source SHA-256: `e00a6ef5ca154a2e555cf7f9db16d336a5f520778795b51461b8e3fd8f888f42`. There are 100 base modules from the supplied 2026-12-12 snapshot (archive SHA-256 `a6dfcc271b9e7d54ca45be7d749d0bc69edd7c844327a76248f2b358c0cb11d2`) plus 142 further modules. The CLI probe is not a proof module. The independent supplement has its own source SHA-256 `ba82d71ee88e6bc2c575a52b9c4a763d7fa351c777250496dba6a381cb459579`.
 * `receipts/` contains a clean core replay log, a separate 22-entry statement probe and the supplement’s three-entry replay receipt. The stored receipts were obtained by invoking the corresponding stages separately, not by timing the wrapper. Timings, paths and diagnostics from untrusted reruns are not part of the theorem. The four combined entries use only `propext`, `Classical.choice` and `Quot.sound`. The two examples use only `propext`.
 
-This package is private. Authorship, contributions, venue, priority and distribution terms have not been determined.
