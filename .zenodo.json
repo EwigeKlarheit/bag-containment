@@ -1,1 +1,26 @@
-
+{
+  "title": "Undecidability of Conjunctive Query Containment under Bag Semantics and Unconditional Linear Information Inequalities",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-13",
+  "creators": [
+    {
+      "name": "EW"
+    }
+  ],
+  "description": "Proof manuscripts and Lean 4 formalization establishing the undecidability of conjunctive query containment under both bag-bag and bag-set semantics, even for connected boolean conjunctive queries over a single ternary relation with no constants, no repeated variables within atoms, and an alpha-acyclic right-hand side. The reduction proceeds via an exact maximum-entropy duality for conjunctive queries, a polynomial-time compilation of general Max-IIP instances into acyclic ternary queries, and an encoding of two-counter machine halting into a single unconditional homogeneous linear information inequality (simultaneously yielding undecidability for unconditional linear Shannon/almost-entropic inequalities and fixed-field linear rank inequalities).",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "conjunctive query containment",
+    "bag semantics",
+    "multiset semantics",
+    "undecidability",
+    "linear information inequalities",
+    "almost-entropic cone",
+    "linear rank inequalities",
+    "database theory",
+    "Lean 4"
+  ],
+  "notes": "Generated with autonomous mathematical reasoning (GPT-6.3-Astra) and verified via Lean 4 formalization."
+}
