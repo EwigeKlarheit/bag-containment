@@ -1,0 +1,140 @@
+mathlib4 c5ea00351c28e24afc9f0f84379aa41082b1188f
+Cli 6b907cf12b2e445ccb7c24bc208ef04a1f39e84c
+batteries 32dc18cde3684679f3c003de608743b57498c56f
+Qq a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c
+aesop 558915ae105bfd8074e22d597613d1961822adc2
+proofwidgets a84b3e2475d5c5ab979567b1ad8aea21b764bcf8
+importGraph 515cf9d0c00ece5e661f6de4326a53dedc1e8ea1
+LeanSearchClient c5d5b8fe6e5158def25cd28eb94e4141ad97c843
+plausible a456461b368b71d2accd95234832cd9c174b5437
+Lean (version 4.30.0, x86_64-unknown-linux-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+Bag.Effective.Sharp.ternary_23_24 :
+  ∃ K, Conclusion Tri Flat.Included (Flat.Cost Flat.ter) K ∧ NoSmall Flat.ter (Within Tri K)
+Bag.Effective.Sharp.directed_23_24 (g : ℕ) :
+  ∃ K, Conclusion (Arrow g) Flat.Included (Flat.Cost Flat.bin) K ∧ NoSmall Flat.bin (Within (Arrow g) K)
+Bag.Effective.Sharp.undirected_23_24 :
+  ∃ K, Conclusion Simple (fun x => Flat.Compared) Price K ∧ NoSmallGraph (Within Simple K)
+Bag.Effective.Sharp.promise_25 :
+  (∀ (p : Flat.Pair → Prop),
+      (∀ (w : Flat.Pair), Flat.Promised w → (p w ↔ Flat.Included false w)) → ¬REPred p ∧ ¬ComputablePred p) ∧
+    ∀ (f : Flat.Pair → ℕ), Computable f → ∃ w, Flat.Promised w ∧ Flat.Costly (f w) w
+Bag.Effective.Flat.complete (s : Bool) :
+  (REPred fun w => ¬Flat.Included s w) ∧
+    ∀ (p : ℕ → Prop), REPred p → ∃ f, Primrec f ∧ ∀ (n : ℕ), Flat.TypedPair (f n) ∧ (¬Flat.Included s (f n) ↔ p n)
+Bag.Effective.Sharp.tri_series : Series Tri Flat.Included (Flat.Cost Flat.ter)
+Bag.Effective.Sharp.arrow_series (g : ℕ) : Series (Arrow g) Flat.Included (Flat.Cost Flat.bin)
+Bag.Effective.Sharp.simple_series : Series Simple (fun x => Flat.Compared) Price
+Bag.Effective.Sharp.tri_cost (c : Reg.Block) (n t : ℕ) (e : Stops (Reg.Control.code c n) (Reg.Control.beginAt c n))
+  (runs : Long c n t) : Flat.Cost Flat.ter (floorSize t) (tri c n)
+Bag.Effective.Sharp.arrow_cost (g : ℕ) (c : Reg.Block) (n t : ℕ)
+  (e : Stops (Reg.Control.code c n) (Reg.Control.beginAt c n)) (runs : Long c n t) :
+  Flat.Cost Flat.bin (floorSize t) (arrow g c n)
+Bag.Effective.Sharp.simple_cost (c : Reg.Block) (n t : ℕ) (e : Stops (Reg.Control.code c n) (Reg.Control.beginAt c n))
+  (runs : Long c n t) : Price (floorSize t) (simple c n)
+Bag.finished.{u_1} {σ : Type u_1} (prog : σ → Ins σ) (s : σ) (h : Stops prog s) :
+  ∃ n, (∀ t < n, (machine prog s).fires t) ∧ prog ((machine prog s).pc n) = Ins.halt
+def Bag.floorSize : ℕ → ℕ :=
+fun n => 2 ^ 2 ^ (128 * n)
+def Bag.Effective.Long : Reg.Block → ℕ → ℕ → Prop :=
+fun b n t => ∀ k < t, (machine (Reg.Control.code b n) (Reg.Control.beginAt b n)).fires k
+def Bag.Effective.Sharp.Series : (ℕ → Flat.Pair → Prop) → (Bool → Flat.Pair → Prop) → (ℕ → Flat.Pair → Prop) → Prop :=
+fun C test size =>
+  ∀ (b : Reg.Block),
+    ∃ k f,
+      Primrec f ∧
+        ∀ (n : ℕ),
+          C k (f n) ∧
+            (∀ (s : Bool), test s (f n) ↔ ¬Stops (Reg.Control.code b n) (Reg.Control.beginAt b n)) ∧
+              ∀ (t : ℕ), Stops (Reg.Control.code b n) (Reg.Control.beginAt b n) → Long b n t → size (floorSize t) (f n)
+def Bag.Effective.Flat.Heavy : ℕ → Flat.Pair → Prop :=
+fun n w =>
+  ¬Flat.Included true w ∧ ∀ (s : Bool) (u : Flat.Trial), Flat.count s w.1 w.2.2 u < Flat.count s w.1 w.2.1 u → n < u.1
+def Bag.Effective.Flat.Cost : {R : Type} →
+  {a : R → Type} → [Fintype R] → [(r : R) → Fintype (a r)] → Flat.Schema a → ℕ → Flat.Pair → Prop :=
+fun {R} {a} [Fintype R] [(r : R) → Fintype (a r)] s n w =>
+  Flat.Heavy n w ∧
+    ∀ (sets : Bool) (u : Flat.Trial),
+      Flat.count sets w.1 w.2.2 u < Flat.count sets w.1 w.2.1 u →
+        have y := Flat.decoded s sets (Equiv.refl (Fin u.1)) u.2.2;
+        n < 3 * (Flat.support y).card ∧ n < 3 * Flat.total y
+def Bag.Effective.Sharp.Price : ℕ → Flat.Pair → Prop :=
+fun n w =>
+  ¬Flat.Compared w ∧
+    ∃ q p,
+      ∃ (l : J.Bright q) (r : J.Bright p),
+        Flat.Real q p w ∧
+          ∀ (D : Type) [inst : Fintype D] (g : J.Graph D),
+            J.homs (J.frame p r) g < J.homs (J.frame q l) g → n < Fintype.card D ∧ n < 4 * Flat.edgeCount g + 2
+def Bag.Effective.Flat.Promised : Flat.Pair → Prop :=
+fun w => Flat.Included true w ∧ ∃ q p, Flat.Real q p w ∧ Sel.Simple q ∧ Sel.Simple p
+def Bag.Effective.Flat.Costly : ℕ → Flat.Pair → Prop :=
+fun n w =>
+  ¬Flat.Included false w ∧
+    ∀ (v : Flat.Trial),
+      Flat.count false w.1 w.2.2 v < Flat.count false w.1 w.2.1 v →
+        ∃ i j, i < v.1 ∧ j < v.1 ∧ n < Flat.read false v.2.2 (0, [i, j])
+Bag.Effective.Flat.iron_cost (b : Reg.Block) (n t : ℕ) (halt : Stops (Reg.Control.code b n) (Reg.Control.beginAt b n))
+  (h : Long b n t) : Flat.Costly (floorSize t) (Flat.iron (query b n))
+Bag.Effective.Flat.included_bag {R : Type} {a : R → Type} (s : Flat.Schema a) [Fintype R] [(r : R) → Fintype (a r)]
+  (q p : Raw.CQ a) (x : Flat.Names q.V) (y : Flat.Names p.V) :
+  Flat.Included false (0, Flat.code s q x, Flat.code s p y) ↔ q.Bag p
+Bag.Effective.Flat.included_set {R : Type} {a : R → Type} (s : Flat.Schema a) [Fintype R] [(r : R) → Fintype (a r)]
+  (q p : Raw.CQ a) (x : Flat.Names q.V) (y : Flat.Names p.V) :
+  Flat.Included true (0, Flat.code s q x, Flat.code s p y) ↔ q.SetInput p
+Bag.Effective.Flat.hom_pair {q p : Raw.CQ Raw.Corridor.binary} (hq : J.Bright q) (hp : J.Bright p) {w : Flat.Pair}
+  (hw : Flat.Real q p w) :
+  Flat.Compared w ↔ ∀ (D : Type) [inst : Fintype D] (g : J.Graph D), J.homs (J.frame q hq) g ≤ J.homs (J.frame p hp) g
+Bag.Reg.Control.exact_simulation (a : Reg.Cmd) (b : Reg.Block) (hc : Reg.Compiles Reg.evalStore a b) (n : ℕ) :
+  Stops (Reg.Control.program b n) (Reg.Control.start b n) ↔ Reg.Terminates a n
+Bag.entropy_growth.{u_1} {σ : Type u_1} [Fintype σ] {prog : σ → Ins σ} (r : Run prog) (s : Sample)
+  (v : Values (St σ) s.Var) (n : ℕ) (h : ∀ k < n, r.fires k) :
+  ∃ i,
+    2 ^ (128 * n) * (v.signal (r.pc 0, 0) - 10 ^ 30 * (v.penalty (slow prog)).val) +
+        Bag.budget (v.penalty (slow prog)).val (128 * n) ≤
+      H (v.X (r.pc n, 0) i)
+Bag.lower_entropy {σ : Type} [Fintype σ] (prog : σ → Ins σ) (s : σ) {d : Sample} (x : Letter (St σ) → d.Var) (n : ℕ)
+  (h : ∀ k < n, (machine prog s).fires k)
+  (gap : Real.log 2 < Form.evalList x (compile prog s).neg - Form.evalList x (compile prog s).pos) :
+  ∃ l, Real.log ↑(floorSize n) < H (x l)
+Bag.Effective.unbounded_clock :
+  ∃ b,
+    ∀ (f : ℕ → ℕ),
+      Computable f →
+        ∃ n t, Stops (Reg.Control.code b (2 ^ n)) (Reg.Control.beginAt b (2 ^ n)) ∧ Long b (2 ^ n) t ∧ f n < t
+Bag.Effective.Flat.Examples.repeated :
+  (Flat.count false 0 Flat.Examples.twice Flat.Examples.single,
+        Flat.count false 0 Flat.Examples.once Flat.Examples.single) =
+      (4, 2) ∧
+    (Flat.count true 0 Flat.Examples.twice Flat.Examples.single,
+        Flat.count true 0 Flat.Examples.once Flat.Examples.single) =
+      (1, 1)
+Bag.Effective.Flat.Examples.orientation :
+  (Flat.count false 0 Flat.Examples.arc Flat.Examples.graph,
+        Flat.count false 0 Flat.Examples.path Flat.Examples.graph) =
+      (1, 0) ∧
+    (Flat.count true 0 Flat.Examples.arc Flat.Examples.graph,
+        Flat.count true 0 Flat.Examples.path Flat.Examples.graph) =
+      (1, 0)
+'Bag.Effective.Sharp.ternary_23_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.directed_23_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.undirected_23_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.promise_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Flat.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.tri_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.arrow_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.simple_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.tri_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.arrow_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Sharp.simple_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.finished' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Flat.iron_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Flat.included_bag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Flat.included_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Flat.hom_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Reg.Control.exact_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.entropy_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.lower_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.unbounded_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Flat.Examples.repeated' depends on axioms: [propext]
+'Bag.Effective.Flat.Examples.orientation' depends on axioms: [propext]
+Statement probe: 22/22

@@ -1,0 +1,35 @@
+def Bag.Effective.Description.Scheme.Represents : {A : Type} →
+  [inst : Primcodable A] → Scheme A → Pair → List A → ℕ → Prop :=
+fun {A} [Primcodable A] d w s n => d.legal (w, s) ∧ n ∈ d.measure (w, s)
+def Bag.Effective.Description.Hard : {A : Type} → [inst : Primcodable A] → (Pair → Prop) → Scheme A → Prop :=
+fun {A} [Primcodable A] C d =>
+  ∀ (b : Pair → ℕ),
+    Computable b →
+      ∃ w,
+        C w ∧
+          (∀ (u : Bool), ¬Included u w) ∧
+            ∀ (u : Bool) (t : Trial),
+              count u w.1 w.2.2 t < count u w.1 w.2.1 t → ∀ (s : List A), d.Represents w s t.1 → b w < s.length
+def Bag.Effective.Description.HardGraph : {A : Type} → [inst : Primcodable A] → (Pair → Prop) → Scheme A → Prop :=
+fun {A} [Primcodable A] C d =>
+  ∀ (b : Pair → ℕ),
+    Computable b →
+      ∃ w,
+        C w ∧
+          ¬Compared w ∧
+            ∃ q p,
+              ∃ (l : Bright q) (r : Bright p),
+                Flat.Real q p w ∧
+                  ∀ (D : Type) [inst_1 : Fintype D] (g : Graph D),
+                    homs (frame p r) g < homs (frame q l) g →
+                      ∀ (s : List A), d.Represents w s (Fintype.card D) → b w < s.length
+Bag.Effective.Description.ternary_descriptions :
+  ∃ K, ∀ (A : Type) [Fintype A] [inst : Primcodable A] (d : Scheme A), Hard (Within Tri K) d
+Bag.Effective.Description.directed_descriptions (g : ℕ) :
+  ∃ K, ∀ (A : Type) [Fintype A] [inst : Primcodable A] (d : Scheme A), Hard (Within (Arrow g) K) d
+Bag.Effective.Description.undirected_descriptions :
+  ∃ K, ∀ (A : Type) [Fintype A] [inst : Primcodable A] (d : Scheme A), HardGraph (Within Simple K) d
+'Bag.Effective.Description.ternary_descriptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Description.directed_descriptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Effective.Description.undirected_descriptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Supplement: 3/3, replay=True, source_sha256=ba82d71ee88e6bc2c575a52b9c4a763d7fa351c777250496dba6a381cb459579

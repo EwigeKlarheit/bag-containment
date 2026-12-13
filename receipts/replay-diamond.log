@@ -1,0 +1,495 @@
+Lean (version 4.30.0, x86_64-unknown-linux-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+[1/242] Bag.Core  0 axiom reports
+[2/242] Bag.Probability  0 axiom reports
+[3/242] Bag.Shannon  1 axiom reports
+[4/242] Bag.Uniform  2 axiom reports
+[5/242] Bag.Copy  1 axiom reports
+[6/242] Bag.Lengths  0 axiom reports
+[7/242] Bag.Hash  0 axiom reports
+[8/242] Bag.Star  0 axiom reports
+[9/242] Bag.Edge  0 axiom reports
+[10/242] Bag.Path  0 axiom reports
+[11/242] Bag.Mul  1 axiom reports
+[12/242] Bag.Geometry  0 axiom reports
+[13/242] Bag.Exchange  0 axiom reports
+[14/242] Bag.Carry  0 axiom reports
+[15/242] Bag.Ladder  1 axiom reports
+[16/242] Bag.Grid  1 axiom reports
+[17/242] Bag.Propagation  2 axiom reports
+[18/242] Bag.Transfer  2 axiom reports
+[19/242] Bag.Device  1 axiom reports
+[20/242] Bag.Growth  2 axiom reports
+[21/242] Bag.Rules  0 axiom reports
+[22/242] Bag.Instruction  0 axiom reports
+[23/242] Bag.Program  1 axiom reports
+[24/242] Bag.Run  2 axiom reports
+[25/242] Bag.Charge  0 axiom reports
+[26/242] Bag.Labels  0 axiom reports
+[27/242] Bag.Chip  0 axiom reports
+[28/242] Bag.Sentence  2 axiom reports
+[29/242] Bag.Rank  1 axiom reports
+[30/242] Bag.Realize  3 axiom reports
+[31/242] Bag.Coordinates  0 axiom reports
+[32/242] Bag.Links  0 axiom reports
+[33/242] Bag.Delivery  0 axiom reports
+[34/242] Bag.Clock  0 axiom reports
+[35/242] Bag.Tape  0 axiom reports
+[36/242] Bag.Orbit  1 axiom reports
+[37/242] Bag.Arithmetic  0 axiom reports
+[38/242] Bag.Markers  0 axiom reports
+[39/242] Bag.Rotation  1 axiom reports
+[40/242] Bag.Levels  0 axiom reports
+[41/242] Bag.RankHalt  2 axiom reports
+[42/242] Bag.Dichotomy  3 axiom reports
+[43/242] Bag.Morphism  2 axiom reports
+[44/242] Bag.EntropyCounter  4 axiom reports
+[45/242] Bag.Seed  2 axiom reports
+[46/242] Bag.Collision  1 axiom reports
+[47/242] Bag.Compression  2 axiom reports
+[48/242] Bag.Rates  0 axiom reports
+[49/242] Bag.Model  0 axiom reports
+[50/242] Bag.Profile  2 axiom reports
+[51/242] Bag.Closure  1 axiom reports
+[52/242] Bag.Product  1 axiom reports
+[53/242] Bag.Extension  1 axiom reports
+[54/242] Bag.EntropyLaw  3 axiom reports
+[55/242] Bag.Expansion  0 axiom reports
+[56/242] Bag.Expressions  0 axiom reports
+[57/242] Bag.Interpret  1 axiom reports
+[58/242] Bag.StarForwardGibbs  3 axiom reports
+[59/242] Bag.StarForwardRows  3 axiom reports
+[60/242] Bag.StarSound  3 axiom reports
+[61/242] Bag.StarReverse  2 axiom reports
+[62/242] Bag.StarCounter  4 axiom reports
+[63/242] Bag.StarReverseGap  2 axiom reports
+[64/242] Bag.Reduction  3 axiom reports
+[65/242] Bag.Amplify  1 axiom reports
+[66/242] Bag.Block  0 axiom reports
+[67/242] Bag.BlockSteps  3 axiom reports
+[68/242] Bag.BlockOps  2 axiom reports
+[69/242] Bag.Raw  2 axiom reports
+[70/242] Bag.EffectiveCorridor  4 axiom reports
+[71/242] Bag.EffectiveTracks  2 axiom reports
+[72/242] Bag.EffectiveSubstitute  3 axiom reports
+[73/242] Bag.EffectiveWalking  2 axiom reports
+[74/242] Bag.EffectivePorts  3 axiom reports
+[75/242] Bag.EffectiveNetwork  4 axiom reports
+[76/242] Bag.EffectiveHub  4 axiom reports
+[77/242] Bag.EffectiveLists  3 axiom reports
+[78/242] Bag.EffectiveSearch  2 axiom reports
+[79/242] Bag.EffectiveDomain  1 axiom reports
+[80/242] Bag.EffectiveFlat  2 axiom reports
+[81/242] Bag.EffectiveBridge  3 axiom reports
+[82/242] Bag.RawDB  3 axiom reports
+[83/242] Bag.RawStar  4 axiom reports
+[84/242] Bag.RawSafe  4 axiom reports
+[85/242] Bag.EffectiveOpPrint  2 axiom reports
+[86/242] Bag.EffectiveOpPrim  2 axiom reports
+[87/242] Bag.EffectiveLayout  3 axiom reports
+[88/242] Bag.EffectiveDraw  2 axiom reports
+[89/242] Bag.EffectiveDrawPrim  2 axiom reports
+[90/242] Bag.EffectiveEngrave  2 axiom reports
+[91/242] Bag.EffectivePanel  3 axiom reports
+[92/242] Bag.EffectiveEncoding  2 axiom reports
+[93/242] Bag.EffectiveScore  2 axiom reports
+[94/242] Bag.Pure  3 axiom reports
+[95/242] Bag.MarkStar  0 axiom reports
+[96/242] Bag.MarkRows  3 axiom reports
+[97/242] Bag.MarkBound  6 axiom reports
+[98/242] Bag.Size  3 axiom reports
+[99/242] Bag.MarkedRaw  0 axiom reports
+[100/242] Bag.MarkedRawEval  3 axiom reports
+[101/242] Bag.MarkedRawBound  5 axiom reports
+[102/242] Bag.MarkedRawSafe  4 axiom reports
+[103/242] Bag.RawOrder  3 axiom reports
+[104/242] Bag.RawAlpha  2 axiom reports
+[105/242] Bag.RawMarkedAlpha  3 axiom reports
+[106/242] Bag.RawRegular  4 axiom reports
+[107/242] Bag.RawCount  4 axiom reports
+[108/242] Bag.MarkedPure  5 axiom reports
+[109/242] Bag.EffectiveSyntax  3 axiom reports
+[110/242] Bag.EffectiveColumns  2 axiom reports
+[111/242] Bag.EffectiveEmitFlat  2 axiom reports
+[112/242] Bag.EffectiveFilters  2 axiom reports
+[113/242] Bag.EffectiveFormat  1 axiom reports
+[114/242] Bag.Walk  0 axiom reports
+[115/242] Bag.Register  0 axiom reports
+[116/242] Bag.JoinBlock  0 axiom reports
+[117/242] Bag.PrimeStore  4 axiom reports
+[118/242] Bag.LoopBlock  1 axiom reports
+[119/242] Bag.Prefix  0 axiom reports
+[120/242] Bag.MachineCode  1 axiom reports
+[121/242] Bag.EffectiveSlot  3 axiom reports
+[122/242] Bag.EffectiveTemplates  1 axiom reports
+[123/242] Bag.EffectiveNatural  3 axiom reports
+[124/242] Bag.RegMacros  1 axiom reports
+[125/242] Bag.RegVector  1 axiom reports
+[126/242] Bag.RegPrim  2 axiom reports
+[127/242] Bag.RegSearch  1 axiom reports
+[128/242] Bag.RegUniversal  4 axiom reports
+[129/242] Bag.RegReductions  1 axiom reports
+[130/242] Bag.EffectiveUndecidable  10 axiom reports
+[131/242] Bag.EffectiveCompleteness  7 axiom reports
+[132/242] Bag.EffectiveEnvelope  2 axiom reports
+[133/242] Bag.EffectiveBinary  5 axiom reports
+[134/242] Bag.EffectivePaint  4 axiom reports
+[135/242] Bag.EffectiveTint  4 axiom reports
+[136/242] Bag.EffectiveConnect  3 axiom reports
+[137/242] Bag.EffectiveCounter  1 axiom reports
+[138/242] Bag.EffectiveExamples  2 axiom reports
+[139/242] Bag.EffectiveHeight  4 axiom reports
+[140/242] Bag.EffectiveFacts  2 axiom reports
+[141/242] Bag.EffectiveFiber  2 axiom reports
+[142/242] Bag.EffectiveFiberAmplify  3 axiom reports
+[143/242] Bag.EffectiveMesh  1 axiom reports
+[144/242] Bag.EffectiveGrid  1 axiom reports
+[145/242] Bag.EffectiveMeshSpace  1 axiom reports
+[146/242] Bag.EffectiveFiberAux  22 axiom reports
+[147/242] Bag.EffectiveFiberAuxTable  10 axiom reports
+[148/242] Bag.EffectiveMeshPeaks  2 axiom reports
+[149/242] Bag.EffectiveMeshTargets  3 axiom reports
+[150/242] Bag.EffectiveFiberAuxUpper  4 axiom reports
+[151/242] Bag.EffectiveFiberLocal  10 axiom reports
+[152/242] Bag.EffectiveMeshBase  2 axiom reports
+[153/242] Bag.EffectiveFiberGap  6 axiom reports
+[154/242] Bag.EffectiveFiberPlus  5 axiom reports
+[155/242] Bag.EffectiveFiberMinus  3 axiom reports
+[156/242] Bag.EffectiveGridSyntax  1 axiom reports
+[157/242] Bag.EffectiveTripleBase  2 axiom reports
+Bag/EffectiveTripleBase.lean:97:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Bag/EffectiveTripleBase.lean:106:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Bag.Raw.Triple.read_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bag.Raw.Triple.eval_hide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[158/242] Bag.EffectiveGridRegular  3 axiom reports
+[159/242] Bag.EffectiveMarkSchema  3 axiom reports
+[160/242] Bag.EffectiveGridPrint  2 axiom reports
+[161/242] Bag.EffectiveFiberPlan  5 axiom reports
+[162/242] Bag.EffectiveFiberPlanPrim  8 axiom reports
+[163/242] Bag.EffectiveMarkCode  2 axiom reports
+[164/242] Bag.EffectiveGirth  3 axiom reports
+[165/242] Bag.EffectiveShape  5 axiom reports
+[166/242] Bag.EffectiveGraphHeight  4 axiom reports
+[167/242] Bag.EffectiveSupport  3 axiom reports
+[168/242] Bag.EffectiveFiberRich  2 axiom reports
+[169/242] Bag.EffectiveGridArms  2 axiom reports
+[170/242] Bag.EffectiveGridRow  2 axiom reports
+[171/242] Bag.EffectiveGridWriter  4 axiom reports
+[172/242] Bag.EffectiveTripleLock  3 axiom reports
+[173/242] Bag.EffectiveGridConnect  4 axiom reports
+[174/242] Bag.EffectiveWidthTree  1 axiom reports
+[175/242] Bag.EffectiveWidthForest  7 axiom reports
+[176/242] Bag.EffectiveGridForest  1 axiom reports
+[177/242] Bag.EffectiveMeshBalance  2 axiom reports
+[178/242] Bag.EffectiveMeshEntropy  2 axiom reports
+[179/242] Bag.EffectiveGridEval  2 axiom reports
+[180/242] Bag.EffectiveMeshInstance  3 axiom reports
+[181/242] Bag.EffectiveMeshLaw  3 axiom reports
+[182/242] Bag.EffectiveGridCode  11 axiom reports
+[183/242] Bag.EffectiveSpike  2 axiom reports
+[184/242] Bag.EffectiveSpikeModel  1 axiom reports
+[185/242] Bag.EffectiveMass  1 axiom reports
+[186/242] Bag.EffectiveSelector  2 axiom reports
+[187/242] Bag.EffectiveSelectorSyntax  1 axiom reports
+[188/242] Bag.EffectiveSelectorGap  3 axiom reports
+[189/242] Bag.EffectiveWeights  7 axiom reports
+[190/242] Bag.EffectiveHooks  1 axiom reports
+[191/242] Bag.EffectiveHookSound  4 axiom reports
+[192/242] Bag.EffectiveHookGap  1 axiom reports
+[193/242] Bag.EffectiveHookHost  2 axiom reports
+[194/242] Bag.EffectiveHookShape  1 axiom reports
+[195/242] Bag.EffectiveHookPoints  2 axiom reports
+[196/242] Bag.EffectiveHookSchema  2 axiom reports
+[197/242] Bag.EffectiveHookDraw  1 axiom reports
+[198/242] Bag.EffectiveHookPrim  1 axiom reports
+[199/242] Bag.EffectiveHookFinal  7 axiom reports
+[200/242] Bag.EffectiveJData  4 axiom reports
+[201/242] Bag.EffectiveJTower  2 axiom reports
+[202/242] Bag.EffectiveJRead  3 axiom reports
+[203/242] Bag.EffectiveJColor  2 axiom reports
+[204/242] Bag.EffectiveJHom  2 axiom reports
+[205/242] Bag.EffectiveJDraw  2 axiom reports
+[206/242] Bag.EffectiveJFinite  2 axiom reports
+[207/242] Bag.EffectiveJCompare  2 axiom reports
+[208/242] Bag.EffectiveJTransfer  2 axiom reports
+[209/242] Bag.EffectiveJHard  4 axiom reports
+[210/242] Bag.EffectiveJBound  3 axiom reports
+[211/242] Bag.EffectiveTriplePrint  3 axiom reports
+[212/242] Bag.EffectiveWidthBind  1 axiom reports
+[213/242] Bag.EffectiveWidthEach  2 axiom reports
+[214/242] Bag.EffectiveWidthLift  2 axiom reports
+[215/242] Bag.EffectiveWidthJoin  2 axiom reports
+[216/242] Bag.EffectiveWidthSpoke  1 axiom reports
+[217/242] Bag.EffectiveWidthTwig  1 axiom reports
+[218/242] Bag.EffectiveWidthPath  3 axiom reports
+[219/242] Bag.EffectiveWidthCorridor  3 axiom reports
+[220/242] Bag.EffectiveWidthJ  3 axiom reports
+[221/242] Bag.EffectiveSharpShape  3 axiom reports
+[222/242] Bag.EffectiveSharpGoal  1 axiom reports
+[223/242] Bag.EffectiveWidthWindow  2 axiom reports
+[224/242] Bag.EffectiveWidthOpen  2 axiom reports
+[225/242] Bag.EffectiveWidthFront  2 axiom reports
+[226/242] Bag.EffectiveWidthRow  3 axiom reports
+[227/242] Bag.EffectiveWidthSlot  2 axiom reports
+[228/242] Bag.EffectiveWidthFinal  7 axiom reports
+[229/242] Bag.EffectiveWidthPlan  3 axiom reports
+[230/242] Bag.EffectiveSharpArrow  5 axiom reports
+[231/242] Bag.EffectiveTriplePath  2 axiom reports
+[232/242] Bag.EffectiveTripleScore  3 axiom reports
+[233/242] Bag.EffectiveTripleModel  4 axiom reports
+[234/242] Bag.EffectiveTripleClean  3 axiom reports
+[235/242] Bag.EffectiveTripleGraft  2 axiom reports
+[236/242] Bag.EffectiveTripleCrown  3 axiom reports
+[237/242] Bag.EffectiveTripleTagTree  3 axiom reports
+[238/242] Bag.EffectiveTripleTree  6 axiom reports
+[239/242] Bag.EffectiveTriple  3 axiom reports
+[240/242] Bag.EffectiveSharpTri  4 axiom reports
+[241/242] Bag.EffectiveSharpSimple  5 axiom reports
+[242/242] Bag.EffectiveSharpFinal  5 axiom reports
+[1/242] replay Bag.Core
+[2/242] replay Bag.Probability
+[3/242] replay Bag.Shannon
+[4/242] replay Bag.Uniform
+[5/242] replay Bag.Copy
+[6/242] replay Bag.Lengths
+[7/242] replay Bag.Hash
+[8/242] replay Bag.Star
+[9/242] replay Bag.Edge
+[10/242] replay Bag.Path
+[11/242] replay Bag.Mul
+[12/242] replay Bag.Geometry
+[13/242] replay Bag.Exchange
+[14/242] replay Bag.Carry
+[15/242] replay Bag.Ladder
+[16/242] replay Bag.Grid
+[17/242] replay Bag.Propagation
+[18/242] replay Bag.Transfer
+[19/242] replay Bag.Device
+[20/242] replay Bag.Growth
+[21/242] replay Bag.Rules
+[22/242] replay Bag.Instruction
+[23/242] replay Bag.Program
+[24/242] replay Bag.Run
+[25/242] replay Bag.Charge
+[26/242] replay Bag.Labels
+[27/242] replay Bag.Chip
+[28/242] replay Bag.Sentence
+[29/242] replay Bag.Rank
+[30/242] replay Bag.Realize
+[31/242] replay Bag.Coordinates
+[32/242] replay Bag.Links
+[33/242] replay Bag.Delivery
+[34/242] replay Bag.Clock
+[35/242] replay Bag.Tape
+[36/242] replay Bag.Orbit
+[37/242] replay Bag.Arithmetic
+[38/242] replay Bag.Markers
+[39/242] replay Bag.Rotation
+[40/242] replay Bag.Levels
+[41/242] replay Bag.RankHalt
+[42/242] replay Bag.Dichotomy
+[43/242] replay Bag.Morphism
+[44/242] replay Bag.EntropyCounter
+[45/242] replay Bag.Seed
+[46/242] replay Bag.Collision
+[47/242] replay Bag.Compression
+[48/242] replay Bag.Rates
+[49/242] replay Bag.Model
+[50/242] replay Bag.Profile
+[51/242] replay Bag.Closure
+[52/242] replay Bag.Product
+[53/242] replay Bag.Extension
+[54/242] replay Bag.EntropyLaw
+[55/242] replay Bag.Expansion
+[56/242] replay Bag.Expressions
+[57/242] replay Bag.Interpret
+[58/242] replay Bag.StarForwardGibbs
+[59/242] replay Bag.StarForwardRows
+[60/242] replay Bag.StarSound
+[61/242] replay Bag.StarReverse
+[62/242] replay Bag.StarCounter
+[63/242] replay Bag.StarReverseGap
+[64/242] replay Bag.Reduction
+[65/242] replay Bag.Amplify
+[66/242] replay Bag.Block
+[67/242] replay Bag.BlockSteps
+[68/242] replay Bag.BlockOps
+[69/242] replay Bag.Raw
+[70/242] replay Bag.EffectiveCorridor
+[71/242] replay Bag.EffectiveTracks
+[72/242] replay Bag.EffectiveSubstitute
+[73/242] replay Bag.EffectiveWalking
+[74/242] replay Bag.EffectivePorts
+[75/242] replay Bag.EffectiveNetwork
+[76/242] replay Bag.EffectiveHub
+[77/242] replay Bag.EffectiveLists
+[78/242] replay Bag.EffectiveSearch
+[79/242] replay Bag.EffectiveDomain
+[80/242] replay Bag.EffectiveFlat
+[81/242] replay Bag.EffectiveBridge
+[82/242] replay Bag.RawDB
+[83/242] replay Bag.RawStar
+[84/242] replay Bag.RawSafe
+[85/242] replay Bag.EffectiveOpPrint
+[86/242] replay Bag.EffectiveOpPrim
+[87/242] replay Bag.EffectiveLayout
+[88/242] replay Bag.EffectiveDraw
+[89/242] replay Bag.EffectiveDrawPrim
+[90/242] replay Bag.EffectiveEngrave
+[91/242] replay Bag.EffectivePanel
+[92/242] replay Bag.EffectiveEncoding
+[93/242] replay Bag.EffectiveScore
+[94/242] replay Bag.Pure
+[95/242] replay Bag.MarkStar
+[96/242] replay Bag.MarkRows
+[97/242] replay Bag.MarkBound
+[98/242] replay Bag.Size
+[99/242] replay Bag.MarkedRaw
+[100/242] replay Bag.MarkedRawEval
+[101/242] replay Bag.MarkedRawBound
+[102/242] replay Bag.MarkedRawSafe
+[103/242] replay Bag.RawOrder
+[104/242] replay Bag.RawAlpha
+[105/242] replay Bag.RawMarkedAlpha
+[106/242] replay Bag.RawRegular
+[107/242] replay Bag.RawCount
+[108/242] replay Bag.MarkedPure
+[109/242] replay Bag.EffectiveSyntax
+[110/242] replay Bag.EffectiveColumns
+[111/242] replay Bag.EffectiveEmitFlat
+[112/242] replay Bag.EffectiveFilters
+[113/242] replay Bag.EffectiveFormat
+[114/242] replay Bag.Walk
+[115/242] replay Bag.Register
+[116/242] replay Bag.JoinBlock
+[117/242] replay Bag.PrimeStore
+[118/242] replay Bag.LoopBlock
+[119/242] replay Bag.Prefix
+[120/242] replay Bag.MachineCode
+[121/242] replay Bag.EffectiveSlot
+[122/242] replay Bag.EffectiveTemplates
+[123/242] replay Bag.EffectiveNatural
+[124/242] replay Bag.RegMacros
+[125/242] replay Bag.RegVector
+[126/242] replay Bag.RegPrim
+[127/242] replay Bag.RegSearch
+[128/242] replay Bag.RegUniversal
+[129/242] replay Bag.RegReductions
+[130/242] replay Bag.EffectiveUndecidable
+[131/242] replay Bag.EffectiveCompleteness
+[132/242] replay Bag.EffectiveEnvelope
+[133/242] replay Bag.EffectiveBinary
+[134/242] replay Bag.EffectivePaint
+[135/242] replay Bag.EffectiveTint
+[136/242] replay Bag.EffectiveConnect
+[137/242] replay Bag.EffectiveCounter
+[138/242] replay Bag.EffectiveExamples
+[139/242] replay Bag.EffectiveHeight
+[140/242] replay Bag.EffectiveFacts
+[141/242] replay Bag.EffectiveFiber
+[142/242] replay Bag.EffectiveFiberAmplify
+[143/242] replay Bag.EffectiveMesh
+[144/242] replay Bag.EffectiveGrid
+[145/242] replay Bag.EffectiveMeshSpace
+[146/242] replay Bag.EffectiveFiberAux
+[147/242] replay Bag.EffectiveFiberAuxTable
+[148/242] replay Bag.EffectiveMeshPeaks
+[149/242] replay Bag.EffectiveMeshTargets
+[150/242] replay Bag.EffectiveFiberAuxUpper
+[151/242] replay Bag.EffectiveFiberLocal
+[152/242] replay Bag.EffectiveMeshBase
+[153/242] replay Bag.EffectiveFiberGap
+[154/242] replay Bag.EffectiveFiberPlus
+[155/242] replay Bag.EffectiveFiberMinus
+[156/242] replay Bag.EffectiveGridSyntax
+[157/242] replay Bag.EffectiveTripleBase
+[158/242] replay Bag.EffectiveGridRegular
+[159/242] replay Bag.EffectiveMarkSchema
+[160/242] replay Bag.EffectiveGridPrint
+[161/242] replay Bag.EffectiveFiberPlan
+[162/242] replay Bag.EffectiveFiberPlanPrim
+[163/242] replay Bag.EffectiveMarkCode
+[164/242] replay Bag.EffectiveGirth
+[165/242] replay Bag.EffectiveShape
+[166/242] replay Bag.EffectiveGraphHeight
+[167/242] replay Bag.EffectiveSupport
+[168/242] replay Bag.EffectiveFiberRich
+[169/242] replay Bag.EffectiveGridArms
+[170/242] replay Bag.EffectiveGridRow
+[171/242] replay Bag.EffectiveGridWriter
+[172/242] replay Bag.EffectiveTripleLock
+[173/242] replay Bag.EffectiveGridConnect
+[174/242] replay Bag.EffectiveWidthTree
+[175/242] replay Bag.EffectiveWidthForest
+[176/242] replay Bag.EffectiveGridForest
+[177/242] replay Bag.EffectiveMeshBalance
+[178/242] replay Bag.EffectiveMeshEntropy
+[179/242] replay Bag.EffectiveGridEval
+[180/242] replay Bag.EffectiveMeshInstance
+[181/242] replay Bag.EffectiveMeshLaw
+[182/242] replay Bag.EffectiveGridCode
+[183/242] replay Bag.EffectiveSpike
+[184/242] replay Bag.EffectiveSpikeModel
+[185/242] replay Bag.EffectiveMass
+[186/242] replay Bag.EffectiveSelector
+[187/242] replay Bag.EffectiveSelectorSyntax
+[188/242] replay Bag.EffectiveSelectorGap
+[189/242] replay Bag.EffectiveWeights
+[190/242] replay Bag.EffectiveHooks
+[191/242] replay Bag.EffectiveHookSound
+[192/242] replay Bag.EffectiveHookGap
+[193/242] replay Bag.EffectiveHookHost
+[194/242] replay Bag.EffectiveHookShape
+[195/242] replay Bag.EffectiveHookPoints
+[196/242] replay Bag.EffectiveHookSchema
+[197/242] replay Bag.EffectiveHookDraw
+[198/242] replay Bag.EffectiveHookPrim
+[199/242] replay Bag.EffectiveHookFinal
+[200/242] replay Bag.EffectiveJData
+[201/242] replay Bag.EffectiveJTower
+[202/242] replay Bag.EffectiveJRead
+[203/242] replay Bag.EffectiveJColor
+[204/242] replay Bag.EffectiveJHom
+[205/242] replay Bag.EffectiveJDraw
+[206/242] replay Bag.EffectiveJFinite
+[207/242] replay Bag.EffectiveJCompare
+[208/242] replay Bag.EffectiveJTransfer
+[209/242] replay Bag.EffectiveJHard
+[210/242] replay Bag.EffectiveJBound
+[211/242] replay Bag.EffectiveTriplePrint
+[212/242] replay Bag.EffectiveWidthBind
+[213/242] replay Bag.EffectiveWidthEach
+[214/242] replay Bag.EffectiveWidthLift
+[215/242] replay Bag.EffectiveWidthJoin
+[216/242] replay Bag.EffectiveWidthSpoke
+[217/242] replay Bag.EffectiveWidthTwig
+[218/242] replay Bag.EffectiveWidthPath
+[219/242] replay Bag.EffectiveWidthCorridor
+[220/242] replay Bag.EffectiveWidthJ
+[221/242] replay Bag.EffectiveSharpShape
+[222/242] replay Bag.EffectiveSharpGoal
+[223/242] replay Bag.EffectiveWidthWindow
+[224/242] replay Bag.EffectiveWidthOpen
+[225/242] replay Bag.EffectiveWidthFront
+[226/242] replay Bag.EffectiveWidthRow
+[227/242] replay Bag.EffectiveWidthSlot
+[228/242] replay Bag.EffectiveWidthFinal
+[229/242] replay Bag.EffectiveWidthPlan
+[230/242] replay Bag.EffectiveSharpArrow
+[231/242] replay Bag.EffectiveTriplePath
+[232/242] replay Bag.EffectiveTripleScore
+[233/242] replay Bag.EffectiveTripleModel
+[234/242] replay Bag.EffectiveTripleClean
+[235/242] replay Bag.EffectiveTripleGraft
+[236/242] replay Bag.EffectiveTripleCrown
+[237/242] replay Bag.EffectiveTripleTagTree
+[238/242] replay Bag.EffectiveTripleTree
+[239/242] replay Bag.EffectiveTriple
+[240/242] replay Bag.EffectiveSharpTri
+[241/242] replay Bag.EffectiveSharpSimple
+[242/242] replay Bag.EffectiveSharpFinal
+OK modules=242 axiom_reports=593 replay=True time=1010.2s source_sha256=e00a6ef5ca154a2e555cf7f9db16d336a5f520778795b51461b8e3fd8f888f42
