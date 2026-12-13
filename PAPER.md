@@ -1,7 +1,7 @@
 # A finite counterexample need not have a computable size bound
 ### Containment of single conjunctive queries under bag and set input semantics
 
-*Private research draft · A proof guide to the accompanying Lean development*
+*Public review draft · A proof guide to the accompanying Lean development*
 
 ## 1. The question and three answers
 

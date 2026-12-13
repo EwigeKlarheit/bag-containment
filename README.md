@@ -1,5 +1,8 @@
 # Undecidability of Bag Conjunctive Query Containment
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25144641.svg)](https://doi.org/10.5281/zenodo.25144641)
+
+**Main result.** Containment of two Boolean conjunctive queries under bag semantics is undecidable, even for connected, constant-free queries over a single ternary relation. The Lean development also verifies the restricted cases and counterexample-size results stated in [the paper](PAPER.md).
+
 Public review draft. The proof covers the conclusions and restrictions in Theorems 23–25 of the supplied notes via a partly different construction.
 
 **Read first:** [short paper](PAPER.md) and [claim-by-claim map](FORMALIZATION.md). The combined entry is [EffectiveSharpFinal.lean](Bag/EffectiveSharpFinal.lean); the quantifiers live in [EffectiveSharpGoal.lean](Bag/EffectiveSharpGoal.lean). [Statements.lean](Statements.lean) prints their types, several bridges, two concrete sanity tests and their transitive logical dependencies.
